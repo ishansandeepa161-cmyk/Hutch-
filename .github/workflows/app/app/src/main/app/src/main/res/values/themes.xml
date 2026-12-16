@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.ZeroPinger" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF001E</item>
+        <item name="colorPrimaryVariant">#990012</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">#080808</item>
+        <item name="android:statusBarColor">#080808</item>
+        <item name="android:navigationBarColor">#080808</item>
+    </style>
+</resources>
